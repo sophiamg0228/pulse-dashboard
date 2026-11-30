@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:57:17.862Z",
+  "updated": "2026-11-30T01:51:18.122Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
@@ -7,11 +7,11 @@
         "username": "odontoclave",
         "followers": 6306,
         "media_count": 564,
-        "views_30d": 31988,
+        "views_30d": 31620,
         "reach_28d": 5903,
-        "interactions_30d": 289,
+        "interactions_30d": 286,
         "accounts_engaged_30d": 93,
-        "profile_views_30d": 873,
+        "profile_views_30d": 867,
         "top_posts": [
           {
             "caption": "🖤💙 ¡Llegó el Black Week a Odontoclave!",
@@ -91,10 +91,10 @@
             "followers": 6297
           },
           "2026-11": {
-            "views": 31142,
+            "views": 31213,
             "interactions": 286,
             "accounts_engaged": 92,
-            "profile_views": 843,
+            "profile_views": 848,
             "followers": 6306
           }
         }
@@ -134,11 +134,11 @@
         "username": "ridasaconstructora",
         "followers": 1429,
         "media_count": 678,
-        "views_30d": 19021,
-        "reach_28d": 6195,
-        "interactions_30d": 84,
-        "accounts_engaged_30d": 52,
-        "profile_views_30d": 64,
+        "views_30d": 19026,
+        "reach_28d": 6212,
+        "interactions_30d": 80,
+        "accounts_engaged_30d": 51,
+        "profile_views_30d": 61,
         "top_posts": [
           {
             "caption": "📍 Alvarado, Tolima — Molino Country Club",
@@ -218,7 +218,7 @@
             "followers": 1419
           },
           "2026-11": {
-            "views": 18316,
+            "views": 18438,
             "interactions": 75,
             "accounts_engaged": 49,
             "profile_views": 61,
