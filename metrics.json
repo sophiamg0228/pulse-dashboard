@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-01T01:07:08.125Z",
+  "updated": "2026-12-01T18:40:16.499Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
-        "followers": 6307,
-        "media_count": 564,
-        "views_30d": 31887,
-        "reach_28d": 5981,
+        "followers": 6310,
+        "media_count": 565,
+        "views_30d": 32777,
+        "reach_28d": 6499,
         "interactions_30d": 292,
-        "accounts_engaged_30d": 94,
-        "profile_views_30d": 871,
+        "accounts_engaged_30d": 95,
+        "profile_views_30d": 880,
         "top_posts": [
           {
             "caption": "🖤💙 ¡Llegó el Black Week a Odontoclave!",
@@ -34,10 +34,10 @@
           {
             "caption": "💙 ¿Ya conoces al equipo que cuida tu sonrisa en la sede Puntoclave?",
             "type": "Video",
-            "likes": 18,
+            "likes": 19,
             "comments": 1,
             "video_views": 0,
-            "total_interactions": 19,
+            "total_interactions": 20,
             "timestamp": "2026-11-26T16:02:40+0000"
           },
           {
@@ -91,18 +91,18 @@
             "followers": 6297
           },
           "2026-11": {
-            "views": 31887,
+            "views": 32777,
             "interactions": 292,
-            "accounts_engaged": 94,
-            "profile_views": 871,
-            "followers": 6307
+            "accounts_engaged": 95,
+            "profile_views": 880,
+            "followers": 6310
           },
           "2026-12": {
-            "views": 0,
-            "interactions": 0,
-            "accounts_engaged": 0,
-            "profile_views": 0,
-            "followers": 6307
+            "views": 718,
+            "interactions": 4,
+            "accounts_engaged": 1,
+            "profile_views": 17,
+            "followers": 6310
           }
         }
       },
@@ -145,9 +145,9 @@
       "ig": {
         "username": "ridasaconstructora",
         "followers": 1430,
-        "media_count": 678,
-        "views_30d": 19337,
-        "reach_28d": 6378,
+        "media_count": 679,
+        "views_30d": 19506,
+        "reach_28d": 6217,
         "interactions_30d": 76,
         "accounts_engaged_30d": 50,
         "profile_views_30d": 65,
@@ -189,15 +189,6 @@
             "timestamp": "2026-09-19T16:48:40+0000"
           },
           {
-            "caption": "📍 Alvarado, Tolima",
-            "type": "Imagen",
-            "likes": 4,
-            "comments": 0,
-            "video_views": 0,
-            "total_interactions": 4,
-            "timestamp": "2026-09-04T15:00:11+0000"
-          },
-          {
             "caption": "📍 Alvarado, Tolima — La Riviera",
             "type": "Video",
             "likes": 3,
@@ -205,6 +196,15 @@
             "video_views": 0,
             "total_interactions": 3,
             "timestamp": "2026-11-07T15:01:07+0000"
+          },
+          {
+            "caption": "📍Alvarado Tolima",
+            "type": "Video",
+            "likes": 3,
+            "comments": 0,
+            "video_views": 0,
+            "total_interactions": 3,
+            "timestamp": "2026-09-18T19:12:59+0000"
           }
         ],
         "monthly": {
@@ -230,17 +230,17 @@
             "followers": 1419
           },
           "2026-11": {
-            "views": 19337,
+            "views": 19506,
             "interactions": 76,
             "accounts_engaged": 50,
             "profile_views": 65,
             "followers": 1430
           },
           "2026-12": {
-            "views": 0,
+            "views": 578,
             "interactions": 0,
             "accounts_engaged": 0,
-            "profile_views": 0,
+            "profile_views": 1,
             "followers": 1430
           }
         }
