@@ -1,17 +1,17 @@
 {
-  "updated": "2026-11-30T11:05:59.733Z",
+  "updated": "2026-12-01T01:07:08.125Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
-        "followers": 6306,
+        "followers": 6307,
         "media_count": 564,
-        "views_30d": 31680,
-        "reach_28d": 5853,
-        "interactions_30d": 288,
+        "views_30d": 31887,
+        "reach_28d": 5981,
+        "interactions_30d": 292,
         "accounts_engaged_30d": 94,
-        "profile_views_30d": 868,
+        "profile_views_30d": 871,
         "top_posts": [
           {
             "caption": "🖤💙 ¡Llegó el Black Week a Odontoclave!",
@@ -91,16 +91,23 @@
             "followers": 6297
           },
           "2026-11": {
-            "views": 31275,
-            "interactions": 288,
-            "accounts_engaged": 93,
-            "profile_views": 849,
-            "followers": 6306
+            "views": 31887,
+            "interactions": 292,
+            "accounts_engaged": 94,
+            "profile_views": 871,
+            "followers": 6307
+          },
+          "2026-12": {
+            "views": 0,
+            "interactions": 0,
+            "accounts_engaged": 0,
+            "profile_views": 0,
+            "followers": 6307
           }
         }
       },
       "fb": {
-        "fans": 7159,
+        "fans": 7158,
         "impressions_30d": 0,
         "reach_30d": 0,
         "engagements_30d": 0,
@@ -124,6 +131,11 @@
             "impressions": 0,
             "engagements": 0,
             "reach": 0
+          },
+          "2026-12": {
+            "impressions": 0,
+            "engagements": 0,
+            "reach": 0
           }
         }
       }
@@ -132,13 +144,13 @@
       "name": "Ridasa Constructora",
       "ig": {
         "username": "ridasaconstructora",
-        "followers": 1429,
+        "followers": 1430,
         "media_count": 678,
-        "views_30d": 19050,
-        "reach_28d": 6113,
-        "interactions_30d": 80,
-        "accounts_engaged_30d": 51,
-        "profile_views_30d": 61,
+        "views_30d": 19337,
+        "reach_28d": 6378,
+        "interactions_30d": 76,
+        "accounts_engaged_30d": 50,
+        "profile_views_30d": 65,
         "top_posts": [
           {
             "caption": "📍 Alvarado, Tolima — Molino Country Club",
@@ -218,11 +230,18 @@
             "followers": 1419
           },
           "2026-11": {
-            "views": 18463,
-            "interactions": 75,
-            "accounts_engaged": 49,
-            "profile_views": 61,
-            "followers": 1429
+            "views": 19337,
+            "interactions": 76,
+            "accounts_engaged": 50,
+            "profile_views": 65,
+            "followers": 1430
+          },
+          "2026-12": {
+            "views": 0,
+            "interactions": 0,
+            "accounts_engaged": 0,
+            "profile_views": 0,
+            "followers": 1430
           }
         }
       },
@@ -248,6 +267,11 @@
             "reach": 0
           },
           "2026-11": {
+            "impressions": 0,
+            "engagements": 0,
+            "reach": 0
+          },
+          "2026-12": {
             "impressions": 0,
             "engagements": 0,
             "reach": 0
