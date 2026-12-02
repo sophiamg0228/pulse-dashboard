@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-01T18:40:16.499Z",
+  "updated": "2026-12-02T15:27:43.503Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
-        "followers": 6310,
+        "followers": 6309,
         "media_count": 565,
-        "views_30d": 32777,
-        "reach_28d": 6499,
-        "interactions_30d": 292,
-        "accounts_engaged_30d": 95,
-        "profile_views_30d": 880,
+        "views_30d": 34046,
+        "reach_28d": 6303,
+        "interactions_30d": 308,
+        "accounts_engaged_30d": 98,
+        "profile_views_30d": 911,
         "top_posts": [
           {
             "caption": "🖤💙 ¡Llegó el Black Week a Odontoclave!",
@@ -98,11 +98,11 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 718,
-            "interactions": 4,
-            "accounts_engaged": 1,
-            "profile_views": 17,
-            "followers": 6310
+            "views": 1718,
+            "interactions": 16,
+            "accounts_engaged": 12,
+            "profile_views": 45,
+            "followers": 6309
           }
         }
       },
@@ -146,10 +146,10 @@
         "username": "ridasaconstructora",
         "followers": 1430,
         "media_count": 679,
-        "views_30d": 19506,
-        "reach_28d": 6217,
-        "interactions_30d": 76,
-        "accounts_engaged_30d": 50,
+        "views_30d": 19778,
+        "reach_28d": 6081,
+        "interactions_30d": 71,
+        "accounts_engaged_30d": 47,
         "profile_views_30d": 65,
         "top_posts": [
           {
@@ -237,16 +237,16 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 578,
-            "interactions": 0,
-            "accounts_engaged": 0,
-            "profile_views": 1,
+            "views": 1358,
+            "interactions": 2,
+            "accounts_engaged": 2,
+            "profile_views": 4,
             "followers": 1430
           }
         }
       },
       "fb": {
-        "fans": 170,
+        "fans": 169,
         "impressions_30d": 0,
         "reach_30d": 0,
         "engagements_30d": 0,
