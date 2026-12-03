@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-02T15:27:43.503Z",
+  "updated": "2026-12-03T17:51:14.654Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
-        "followers": 6309,
-        "media_count": 565,
-        "views_30d": 34046,
-        "reach_28d": 6303,
-        "interactions_30d": 308,
-        "accounts_engaged_30d": 98,
-        "profile_views_30d": 911,
+        "followers": 6311,
+        "media_count": 562,
+        "views_30d": 33865,
+        "reach_28d": 6118,
+        "interactions_30d": 304,
+        "accounts_engaged_30d": 96,
+        "profile_views_30d": 909,
         "top_posts": [
           {
             "caption": "🖤💙 ¡Llegó el Black Week a Odontoclave!",
@@ -98,16 +98,16 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 1718,
-            "interactions": 16,
-            "accounts_engaged": 12,
-            "profile_views": 45,
-            "followers": 6309
+            "views": 2592,
+            "interactions": 20,
+            "accounts_engaged": 13,
+            "profile_views": 66,
+            "followers": 6311
           }
         }
       },
       "fb": {
-        "fans": 7158,
+        "fans": 7157,
         "impressions_30d": 0,
         "reach_30d": 0,
         "engagements_30d": 0,
@@ -146,11 +146,11 @@
         "username": "ridasaconstructora",
         "followers": 1430,
         "media_count": 679,
-        "views_30d": 19778,
-        "reach_28d": 6081,
-        "interactions_30d": 71,
-        "accounts_engaged_30d": 47,
-        "profile_views_30d": 65,
+        "views_30d": 20507,
+        "reach_28d": 6134,
+        "interactions_30d": 73,
+        "accounts_engaged_30d": 46,
+        "profile_views_30d": 66,
         "top_posts": [
           {
             "caption": "📍 Alvarado, Tolima — Molino Country Club",
@@ -237,10 +237,10 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 1358,
-            "interactions": 2,
-            "accounts_engaged": 2,
-            "profile_views": 4,
+            "views": 2118,
+            "interactions": 7,
+            "accounts_engaged": 6,
+            "profile_views": 7,
             "followers": 1430
           }
         }
