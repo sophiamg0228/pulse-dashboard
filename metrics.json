@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:33:27.359Z",
+  "updated": "2026-12-05T10:13:25.855Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
@@ -7,11 +7,11 @@
         "username": "odontoclave",
         "followers": 6312,
         "media_count": 562,
-        "views_30d": 34780,
-        "reach_28d": 6993,
-        "interactions_30d": 304,
-        "accounts_engaged_30d": 100,
-        "profile_views_30d": 900,
+        "views_30d": 35514,
+        "reach_28d": 7072,
+        "interactions_30d": 305,
+        "accounts_engaged_30d": 102,
+        "profile_views_30d": 908,
         "top_posts": [
           {
             "caption": "🖤💙 ¡Llegó el Black Week a Odontoclave!",
@@ -98,16 +98,16 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 5241,
-            "interactions": 29,
-            "accounts_engaged": 20,
-            "profile_views": 114,
+            "views": 5982,
+            "interactions": 30,
+            "accounts_engaged": 22,
+            "profile_views": 122,
             "followers": 6312
           }
         }
       },
       "fb": {
-        "fans": 7155,
+        "fans": 7156,
         "impressions_30d": 0,
         "reach_30d": 0,
         "engagements_30d": 0,
@@ -146,8 +146,8 @@
         "username": "ridasaconstructora",
         "followers": 1432,
         "media_count": 679,
-        "views_30d": 19013,
-        "reach_28d": 6023,
+        "views_30d": 19108,
+        "reach_28d": 5866,
         "interactions_30d": 70,
         "accounts_engaged_30d": 45,
         "profile_views_30d": 63,
@@ -237,7 +237,7 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 2884,
+            "views": 2989,
             "interactions": 9,
             "accounts_engaged": 7,
             "profile_views": 15,
