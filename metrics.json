@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-04T18:44:19.269Z",
+  "updated": "2026-12-05T01:33:27.359Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
-        "followers": 6311,
+        "followers": 6312,
         "media_count": 562,
-        "views_30d": 33614,
-        "reach_28d": 6121,
-        "interactions_30d": 300,
-        "accounts_engaged_30d": 96,
-        "profile_views_30d": 911,
+        "views_30d": 34780,
+        "reach_28d": 6993,
+        "interactions_30d": 304,
+        "accounts_engaged_30d": 100,
+        "profile_views_30d": 900,
         "top_posts": [
           {
             "caption": "🖤💙 ¡Llegó el Black Week a Odontoclave!",
@@ -98,16 +98,16 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 3002,
-            "interactions": 21,
-            "accounts_engaged": 14,
-            "profile_views": 98,
-            "followers": 6311
+            "views": 5241,
+            "interactions": 29,
+            "accounts_engaged": 20,
+            "profile_views": 114,
+            "followers": 6312
           }
         }
       },
       "fb": {
-        "fans": 7156,
+        "fans": 7155,
         "impressions_30d": 0,
         "reach_30d": 0,
         "engagements_30d": 0,
@@ -144,12 +144,12 @@
       "name": "Ridasa Constructora",
       "ig": {
         "username": "ridasaconstructora",
-        "followers": 1431,
+        "followers": 1432,
         "media_count": 679,
-        "views_30d": 19688,
-        "reach_28d": 5987,
-        "interactions_30d": 71,
-        "accounts_engaged_30d": 47,
+        "views_30d": 19013,
+        "reach_28d": 6023,
+        "interactions_30d": 70,
+        "accounts_engaged_30d": 45,
         "profile_views_30d": 63,
         "top_posts": [
           {
@@ -237,11 +237,11 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 2705,
-            "interactions": 8,
+            "views": 2884,
+            "interactions": 9,
             "accounts_engaged": 7,
-            "profile_views": 13,
-            "followers": 1431
+            "profile_views": 15,
+            "followers": 1432
           }
         }
       },
