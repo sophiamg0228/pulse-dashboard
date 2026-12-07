@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-06T18:32:33.952Z",
+  "updated": "2026-12-07T00:58:22.864Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
-        "followers": 6312,
+        "followers": 6313,
         "media_count": 562,
-        "views_30d": 34953,
-        "reach_28d": 7280,
-        "interactions_30d": 302,
-        "accounts_engaged_30d": 101,
-        "profile_views_30d": 879,
+        "views_30d": 34829,
+        "reach_28d": 7282,
+        "interactions_30d": 293,
+        "accounts_engaged_30d": 100,
+        "profile_views_30d": 877,
         "top_posts": [
           {
             "caption": "🖤💙 ¡Llegó el Black Week a Odontoclave!",
@@ -98,11 +98,11 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 7416,
-            "interactions": 35,
+            "views": 7664,
+            "interactions": 36,
             "accounts_engaged": 22,
-            "profile_views": 146,
-            "followers": 6312
+            "profile_views": 157,
+            "followers": 6313
           }
         }
       },
@@ -144,12 +144,12 @@
       "name": "Ridasa Constructora",
       "ig": {
         "username": "ridasaconstructora",
-        "followers": 1431,
-        "media_count": 680,
-        "views_30d": 19025,
-        "reach_28d": 5709,
-        "interactions_30d": 70,
-        "accounts_engaged_30d": 45,
+        "followers": 1430,
+        "media_count": 679,
+        "views_30d": 18657,
+        "reach_28d": 5743,
+        "interactions_30d": 63,
+        "accounts_engaged_30d": 44,
         "profile_views_30d": 64,
         "top_posts": [
           {
@@ -237,11 +237,11 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 3512,
+            "views": 3656,
             "interactions": 9,
             "accounts_engaged": 8,
             "profile_views": 17,
-            "followers": 1431
+            "followers": 1430
           }
         }
       },
