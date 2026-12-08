@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:36:29.265Z",
+  "updated": "2026-12-08T09:53:59.201Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
@@ -7,11 +7,11 @@
         "username": "odontoclave",
         "followers": 6311,
         "media_count": 560,
-        "views_30d": 34874,
-        "reach_28d": 6814,
+        "views_30d": 34877,
+        "reach_28d": 6460,
         "interactions_30d": 293,
         "accounts_engaged_30d": 100,
-        "profile_views_30d": 880,
+        "profile_views_30d": 873,
         "top_posts": [
           {
             "caption": "👶🦷 ¿Desde cuándo debe ir tu hijo al odontólogo?",
@@ -98,10 +98,10 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 8106,
-            "interactions": 38,
-            "accounts_engaged": 22,
-            "profile_views": 168,
+            "views": 8307,
+            "interactions": 39,
+            "accounts_engaged": 23,
+            "profile_views": 169,
             "followers": 6311
           }
         }
@@ -146,11 +146,11 @@
         "username": "ridasaconstructora",
         "followers": 1431,
         "media_count": 679,
-        "views_30d": 18776,
-        "reach_28d": 5390,
-        "interactions_30d": 63,
-        "accounts_engaged_30d": 44,
-        "profile_views_30d": 64,
+        "views_30d": 18428,
+        "reach_28d": 5197,
+        "interactions_30d": 62,
+        "accounts_engaged_30d": 45,
+        "profile_views_30d": 60,
         "top_posts": [
           {
             "caption": "📍 Alvarado, Tolima — Molino Country Club",
@@ -237,8 +237,8 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 4037,
-            "interactions": 11,
+            "views": 4159,
+            "interactions": 12,
             "accounts_engaged": 10,
             "profile_views": 17,
             "followers": 1431
