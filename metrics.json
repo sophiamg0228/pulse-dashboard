@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-09T06:27:01.571Z",
+  "updated": "2026-12-09T22:04:24.655Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
-        "followers": 6310,
+        "followers": 6313,
         "media_count": 560,
-        "views_30d": 34457,
-        "reach_28d": 6471,
+        "views_30d": 34467,
+        "reach_28d": 6577,
         "interactions_30d": 290,
         "accounts_engaged_30d": 100,
         "profile_views_30d": 860,
@@ -98,11 +98,11 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 8538,
-            "interactions": 39,
-            "accounts_engaged": 23,
-            "profile_views": 180,
-            "followers": 6310
+            "views": 9353,
+            "interactions": 42,
+            "accounts_engaged": 24,
+            "profile_views": 199,
+            "followers": 6313
           }
         }
       },
@@ -145,9 +145,9 @@
       "ig": {
         "username": "ridasaconstructora",
         "followers": 1431,
-        "media_count": 679,
-        "views_30d": 18157,
-        "reach_28d": 5258,
+        "media_count": 680,
+        "views_30d": 18158,
+        "reach_28d": 4848,
         "interactions_30d": 61,
         "accounts_engaged_30d": 43,
         "profile_views_30d": 58,
@@ -237,8 +237,8 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 4383,
-            "interactions": 14,
+            "views": 4626,
+            "interactions": 15,
             "accounts_engaged": 12,
             "profile_views": 17,
             "followers": 1431
