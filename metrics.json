@@ -1,18 +1,27 @@
 {
-  "updated": "2026-12-09T22:04:24.655Z",
+  "updated": "2026-12-10T11:04:23.384Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
         "followers": 6313,
-        "media_count": 560,
-        "views_30d": 34467,
-        "reach_28d": 6577,
-        "interactions_30d": 290,
-        "accounts_engaged_30d": 100,
-        "profile_views_30d": 860,
+        "media_count": 561,
+        "views_30d": 33874,
+        "reach_28d": 6832,
+        "interactions_30d": 262,
+        "accounts_engaged_30d": 93,
+        "profile_views_30d": 825,
         "top_posts": [
+          {
+            "caption": "💙 ¿Ya conoces al equipo que cuida tu sonrisa en la sede Puntoclave?",
+            "type": "Video",
+            "likes": 20,
+            "comments": 1,
+            "video_views": 0,
+            "total_interactions": 21,
+            "timestamp": "2026-11-26T16:02:40+0000"
+          },
           {
             "caption": "👶🦷 ¿Desde cuándo debe ir tu hijo al odontólogo?",
             "type": "Video",
@@ -21,15 +30,6 @@
             "video_views": 0,
             "total_interactions": 21,
             "timestamp": "2026-11-24T14:32:44+0000"
-          },
-          {
-            "caption": "💙 ¿Ya conoces al equipo que cuida tu sonrisa en la sede Puntoclave?",
-            "type": "Video",
-            "likes": 19,
-            "comments": 1,
-            "video_views": 0,
-            "total_interactions": 20,
-            "timestamp": "2026-11-26T16:02:40+0000"
           },
           {
             "caption": "Octubre está terminando. ¿Ya agendaste tu cita? 🦷📅",
@@ -50,6 +50,15 @@
             "timestamp": "2026-10-20T15:00:10+0000"
           },
           {
+            "caption": "🏓 ¡Ping pong de preguntas en Odontoclave Mayorca!",
+            "type": "Video",
+            "likes": 9,
+            "comments": 0,
+            "video_views": 0,
+            "total_interactions": 9,
+            "timestamp": "2026-12-09T22:46:27+0000"
+          },
+          {
             "caption": "Este diciembre, regálate una sonrisa que brille. 🎄✨",
             "type": "Imagen",
             "likes": 7,
@@ -57,15 +66,6 @@
             "video_views": 0,
             "total_interactions": 7,
             "timestamp": "2026-12-01T18:28:40+0000"
-          },
-          {
-            "caption": "¿Sabes qué incluye una limpieza dental profesional? 🦷✨",
-            "type": "Imagen",
-            "likes": 7,
-            "comments": 0,
-            "video_views": 0,
-            "total_interactions": 7,
-            "timestamp": "2026-11-10T15:00:12+0000"
           }
         ],
         "monthly": {
@@ -98,10 +98,10 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 9353,
-            "interactions": 42,
-            "accounts_engaged": 24,
-            "profile_views": 199,
+            "views": 10776,
+            "interactions": 59,
+            "accounts_engaged": 29,
+            "profile_views": 217,
             "followers": 6313
           }
         }
@@ -146,11 +146,11 @@
         "username": "ridasaconstructora",
         "followers": 1431,
         "media_count": 680,
-        "views_30d": 18158,
-        "reach_28d": 4848,
+        "views_30d": 17142,
+        "reach_28d": 4869,
         "interactions_30d": 61,
-        "accounts_engaged_30d": 43,
-        "profile_views_30d": 58,
+        "accounts_engaged_30d": 42,
+        "profile_views_30d": 57,
         "top_posts": [
           {
             "caption": "📍 Alvarado, Tolima — Molino Country Club",
@@ -237,10 +237,10 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 4626,
-            "interactions": 15,
-            "accounts_engaged": 12,
-            "profile_views": 17,
+            "views": 4864,
+            "interactions": 19,
+            "accounts_engaged": 14,
+            "profile_views": 18,
             "followers": 1431
           }
         }
