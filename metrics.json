@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-16T03:28:58.505Z",
+  "updated": "2026-12-16T15:05:15.535Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
-        "followers": 6313,
+        "followers": 6312,
         "media_count": 561,
-        "views_30d": 34219,
-        "reach_28d": 6910,
-        "interactions_30d": 213,
+        "views_30d": 34378,
+        "reach_28d": 6905,
+        "interactions_30d": 214,
         "accounts_engaged_30d": 88,
-        "profile_views_30d": 784,
+        "profile_views_30d": 788,
         "top_posts": [
           {
             "caption": "💙 ¿Ya conoces al equipo que cuida tu sonrisa en la sede Puntoclave?",
@@ -34,10 +34,10 @@
           {
             "caption": "¿Buscas odontólogo en Bello? 🦷",
             "type": "Video",
-            "likes": 15,
+            "likes": 16,
             "comments": 0,
             "video_views": 0,
-            "total_interactions": 15,
+            "total_interactions": 16,
             "timestamp": "2026-12-15T19:00:37+0000"
           },
           {
@@ -98,11 +98,11 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 18320,
-            "interactions": 96,
-            "accounts_engaged": 42,
-            "profile_views": 365,
-            "followers": 6313
+            "views": 18564,
+            "interactions": 98,
+            "accounts_engaged": 43,
+            "profile_views": 371,
+            "followers": 6312
           }
         }
       },
@@ -146,8 +146,8 @@
         "username": "ridasaconstructora",
         "followers": 1435,
         "media_count": 682,
-        "views_30d": 16106,
-        "reach_28d": 4551,
+        "views_30d": 16132,
+        "reach_28d": 4332,
         "interactions_30d": 58,
         "accounts_engaged_30d": 40,
         "profile_views_30d": 70,
@@ -237,7 +237,7 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 7174,
+            "views": 7326,
             "interactions": 30,
             "accounts_engaged": 20,
             "profile_views": 39,
