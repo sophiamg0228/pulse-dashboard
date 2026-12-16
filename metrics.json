@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-15T07:20:34.273Z",
+  "updated": "2026-12-16T03:28:58.505Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
-        "followers": 6314,
-        "media_count": 560,
-        "views_30d": 33658,
-        "reach_28d": 6735,
-        "interactions_30d": 199,
-        "accounts_engaged_30d": 82,
-        "profile_views_30d": 786,
+        "followers": 6313,
+        "media_count": 561,
+        "views_30d": 34219,
+        "reach_28d": 6910,
+        "interactions_30d": 213,
+        "accounts_engaged_30d": 88,
+        "profile_views_30d": 784,
         "top_posts": [
           {
             "caption": "💙 ¿Ya conoces al equipo que cuida tu sonrisa en la sede Puntoclave?",
@@ -30,6 +30,15 @@
             "video_views": 0,
             "total_interactions": 21,
             "timestamp": "2026-11-24T14:32:44+0000"
+          },
+          {
+            "caption": "¿Buscas odontólogo en Bello? 🦷",
+            "type": "Video",
+            "likes": 15,
+            "comments": 0,
+            "video_views": 0,
+            "total_interactions": 15,
+            "timestamp": "2026-12-15T19:00:37+0000"
           },
           {
             "caption": "Octubre está terminando. ¿Ya agendaste tu cita? 🦷📅",
@@ -57,15 +66,6 @@
             "video_views": 0,
             "total_interactions": 11,
             "timestamp": "2026-10-20T15:00:10+0000"
-          },
-          {
-            "caption": "Este diciembre, regálate una sonrisa que brille. 🎄✨",
-            "type": "Imagen",
-            "likes": 7,
-            "comments": 0,
-            "video_views": 0,
-            "total_interactions": 7,
-            "timestamp": "2026-12-01T18:28:40+0000"
           }
         ],
         "monthly": {
@@ -98,11 +98,11 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 16882,
-            "interactions": 78,
-            "accounts_engaged": 33,
-            "profile_views": 343,
-            "followers": 6314
+            "views": 18320,
+            "interactions": 96,
+            "accounts_engaged": 42,
+            "profile_views": 365,
+            "followers": 6313
           }
         }
       },
@@ -145,12 +145,12 @@
       "ig": {
         "username": "ridasaconstructora",
         "followers": 1435,
-        "media_count": 681,
-        "views_30d": 15965,
-        "reach_28d": 4674,
-        "interactions_30d": 56,
+        "media_count": 682,
+        "views_30d": 16106,
+        "reach_28d": 4551,
+        "interactions_30d": 58,
         "accounts_engaged_30d": 40,
-        "profile_views_30d": 69,
+        "profile_views_30d": 70,
         "top_posts": [
           {
             "caption": "📍 Alvarado, Tolima — Molino Country Club",
@@ -198,13 +198,13 @@
             "timestamp": "2026-11-07T15:01:07+0000"
           },
           {
-            "caption": "📍Alvarado Tolima",
-            "type": "Video",
-            "likes": 3,
+            "caption": "📍 Alvarado, Tolima",
+            "type": "Imagen",
+            "likes": 2,
             "comments": 0,
             "video_views": 0,
-            "total_interactions": 3,
-            "timestamp": "2026-09-18T19:12:59+0000"
+            "total_interactions": 2,
+            "timestamp": "2026-12-05T15:00:12+0000"
           }
         ],
         "monthly": {
@@ -237,10 +237,10 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 6513,
-            "interactions": 27,
-            "accounts_engaged": 19,
-            "profile_views": 36,
+            "views": 7174,
+            "interactions": 30,
+            "accounts_engaged": 20,
+            "profile_views": 39,
             "followers": 1435
           }
         }
