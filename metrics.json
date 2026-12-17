@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-16T22:54:00.960Z",
+  "updated": "2026-12-17T03:00:29.184Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
-        "followers": 6314,
+        "followers": 6315,
         "media_count": 561,
-        "views_30d": 34378,
-        "reach_28d": 7062,
-        "interactions_30d": 214,
-        "accounts_engaged_30d": 88,
-        "profile_views_30d": 788,
+        "views_30d": 34239,
+        "reach_28d": 7103,
+        "interactions_30d": 216,
+        "accounts_engaged_30d": 90,
+        "profile_views_30d": 783,
         "top_posts": [
           {
             "caption": "💙 ¿Ya conoces al equipo que cuida tu sonrisa en la sede Puntoclave?",
@@ -34,10 +34,10 @@
           {
             "caption": "¿Buscas odontólogo en Bello? 🦷",
             "type": "Video",
-            "likes": 16,
+            "likes": 17,
             "comments": 0,
             "video_views": 0,
-            "total_interactions": 16,
+            "total_interactions": 17,
             "timestamp": "2026-12-15T19:00:37+0000"
           },
           {
@@ -98,16 +98,16 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 19341,
-            "interactions": 101,
-            "accounts_engaged": 44,
-            "profile_views": 383,
-            "followers": 6314
+            "views": 19732,
+            "interactions": 104,
+            "accounts_engaged": 47,
+            "profile_views": 389,
+            "followers": 6315
           }
         }
       },
       "fb": {
-        "fans": 7152,
+        "fans": 7153,
         "impressions_30d": 0,
         "reach_30d": 0,
         "engagements_30d": 0,
@@ -146,11 +146,11 @@
         "username": "ridasaconstructora",
         "followers": 1435,
         "media_count": 682,
-        "views_30d": 16132,
-        "reach_28d": 4382,
-        "interactions_30d": 58,
-        "accounts_engaged_30d": 40,
-        "profile_views_30d": 70,
+        "views_30d": 16061,
+        "reach_28d": 4391,
+        "interactions_30d": 55,
+        "accounts_engaged_30d": 37,
+        "profile_views_30d": 71,
         "top_posts": [
           {
             "caption": "📍 Alvarado, Tolima — Molino Country Club",
@@ -237,7 +237,7 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 7620,
+            "views": 7748,
             "interactions": 30,
             "accounts_engaged": 20,
             "profile_views": 41,
@@ -246,7 +246,7 @@
         }
       },
       "fb": {
-        "fans": 172,
+        "fans": 173,
         "impressions_30d": 0,
         "reach_30d": 0,
         "engagements_30d": 0,
