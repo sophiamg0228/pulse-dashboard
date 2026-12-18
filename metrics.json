@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:29:21.685Z",
+  "updated": "2026-12-18T23:21:04.989Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
@@ -8,7 +8,7 @@
         "followers": 6311,
         "media_count": 562,
         "views_30d": 34098,
-        "reach_28d": 7265,
+        "reach_28d": 7269,
         "interactions_30d": 206,
         "accounts_engaged_30d": 89,
         "profile_views_30d": 780,
@@ -98,10 +98,10 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 21148,
-            "interactions": 114,
-            "accounts_engaged": 52,
-            "profile_views": 439,
+            "views": 21378,
+            "interactions": 116,
+            "accounts_engaged": 53,
+            "profile_views": 450,
             "followers": 6311
           }
         }
@@ -237,10 +237,10 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 8336,
+            "views": 8378,
             "interactions": 32,
             "accounts_engaged": 21,
-            "profile_views": 43,
+            "profile_views": 44,
             "followers": 1435
           }
         }
