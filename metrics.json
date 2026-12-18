@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-18T01:13:03.258Z",
+  "updated": "2026-12-18T07:45:24.846Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
-        "followers": 6313,
+        "followers": 6312,
         "media_count": 561,
-        "views_30d": 33966,
-        "reach_28d": 7259,
-        "interactions_30d": 205,
+        "views_30d": 34098,
+        "reach_28d": 7263,
+        "interactions_30d": 206,
         "accounts_engaged_30d": 89,
-        "profile_views_30d": 775,
+        "profile_views_30d": 780,
         "top_posts": [
           {
             "caption": "💙 ¿Ya conoces al equipo que cuida tu sonrisa en la sede Puntoclave?",
@@ -34,10 +34,10 @@
           {
             "caption": "¿Buscas odontólogo en Bello? 🦷",
             "type": "Video",
-            "likes": 17,
+            "likes": 18,
             "comments": 0,
             "video_views": 0,
-            "total_interactions": 17,
+            "total_interactions": 18,
             "timestamp": "2026-12-15T19:00:37+0000"
           },
           {
@@ -98,11 +98,11 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 20553,
-            "interactions": 109,
-            "accounts_engaged": 50,
-            "profile_views": 413,
-            "followers": 6313
+            "views": 20685,
+            "interactions": 110,
+            "accounts_engaged": 51,
+            "profile_views": 418,
+            "followers": 6312
           }
         }
       },
@@ -146,9 +146,9 @@
         "username": "ridasaconstructora",
         "followers": 1435,
         "media_count": 682,
-        "views_30d": 15220,
-        "reach_28d": 4408,
-        "interactions_30d": 51,
+        "views_30d": 15349,
+        "reach_28d": 4451,
+        "interactions_30d": 52,
         "accounts_engaged_30d": 34,
         "profile_views_30d": 67,
         "top_posts": [
@@ -237,8 +237,8 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 8070,
-            "interactions": 30,
+            "views": 8199,
+            "interactions": 31,
             "accounts_engaged": 20,
             "profile_views": 43,
             "followers": 1435
