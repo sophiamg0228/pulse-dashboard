@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-19T19:30:43.458Z",
+  "updated": "2026-12-19T22:46:20.302Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
-        "followers": 6311,
+        "followers": 6310,
         "media_count": 562,
         "views_30d": 33965,
-        "reach_28d": 7220,
+        "reach_28d": 7231,
         "interactions_30d": 208,
         "accounts_engaged_30d": 89,
         "profile_views_30d": 782,
@@ -98,11 +98,11 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 21674,
+            "views": 21767,
             "interactions": 117,
             "accounts_engaged": 54,
-            "profile_views": 463,
-            "followers": 6311
+            "profile_views": 464,
+            "followers": 6310
           }
         }
       },
@@ -147,7 +147,7 @@
         "followers": 1436,
         "media_count": 683,
         "views_30d": 14824,
-        "reach_28d": 4443,
+        "reach_28d": 4451,
         "interactions_30d": 51,
         "accounts_engaged_30d": 34,
         "profile_views_30d": 65,
@@ -190,21 +190,21 @@
           },
           {
             "caption": "📍 Alvarado, Tolima",
+            "type": "Video",
+            "likes": 2,
+            "comments": 0,
+            "video_views": 0,
+            "total_interactions": 2,
+            "timestamp": "2026-12-19T17:49:17+0000"
+          },
+          {
+            "caption": "📍 Alvarado, Tolima",
             "type": "Imagen",
             "likes": 2,
             "comments": 0,
             "video_views": 0,
             "total_interactions": 2,
             "timestamp": "2026-12-05T15:00:12+0000"
-          },
-          {
-            "caption": "📍 Alvarado, Tolima — Tamarindo Real",
-            "type": "Video",
-            "likes": 2,
-            "comments": 0,
-            "video_views": 0,
-            "total_interactions": 2,
-            "timestamp": "2026-11-14T21:36:55+0000"
           }
         ],
         "monthly": {
@@ -237,8 +237,8 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 8662,
-            "interactions": 35,
+            "views": 8698,
+            "interactions": 36,
             "accounts_engaged": 22,
             "profile_views": 48,
             "followers": 1436
