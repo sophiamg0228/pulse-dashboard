@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:55:45.859Z",
+  "updated": "2026-12-19T09:53:20.030Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
@@ -7,11 +7,11 @@
         "username": "odontoclave",
         "followers": 6311,
         "media_count": 562,
-        "views_30d": 33940,
-        "reach_28d": 7271,
+        "views_30d": 33965,
+        "reach_28d": 7220,
         "interactions_30d": 208,
         "accounts_engaged_30d": 89,
-        "profile_views_30d": 780,
+        "profile_views_30d": 782,
         "top_posts": [
           {
             "caption": "💙 ¿Ya conoces al equipo que cuida tu sonrisa en la sede Puntoclave?",
@@ -98,10 +98,10 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 21477,
+            "views": 21502,
             "interactions": 116,
             "accounts_engaged": 53,
-            "profile_views": 455,
+            "profile_views": 457,
             "followers": 6311
           }
         }
@@ -144,10 +144,10 @@
       "name": "Ridasa Constructora",
       "ig": {
         "username": "ridasaconstructora",
-        "followers": 1435,
+        "followers": 1436,
         "media_count": 682,
-        "views_30d": 14812,
-        "reach_28d": 4425,
+        "views_30d": 14824,
+        "reach_28d": 4391,
         "interactions_30d": 51,
         "accounts_engaged_30d": 34,
         "profile_views_30d": 65,
@@ -155,56 +155,56 @@
           {
             "caption": "📍 Alvarado, Tolima — Molino Country Club",
             "type": "Imagen",
-            "likes": 6,
+            "likes": 5,
             "comments": 0,
             "video_views": 0,
-            "total_interactions": 6,
+            "total_interactions": 5,
             "timestamp": "2026-09-30T01:00:17+0000"
           },
           {
             "caption": "🚨 ¡ATENCIÓN! Esta promo no se repite: 600 m² por $45 MILLONES 🚨",
             "type": "Video",
-            "likes": 4,
+            "likes": 3,
             "comments": 0,
             "video_views": 0,
-            "total_interactions": 4,
+            "total_interactions": 3,
             "timestamp": "2026-10-23T01:22:56+0000"
           },
           {
             "caption": "600 m² por solo $45 MILLONES 🔥",
             "type": "Video",
-            "likes": 4,
+            "likes": 3,
             "comments": 0,
             "video_views": 0,
-            "total_interactions": 4,
+            "total_interactions": 3,
             "timestamp": "2026-10-08T19:23:25+0000"
           },
           {
             "caption": "📍 Alvarado, Tolima — Molino Country Club",
             "type": "Imagen",
-            "likes": 4,
-            "comments": 0,
-            "video_views": 0,
-            "total_interactions": 4,
-            "timestamp": "2026-09-19T16:48:40+0000"
-          },
-          {
-            "caption": "📍 Alvarado, Tolima — La Riviera",
-            "type": "Video",
             "likes": 3,
             "comments": 0,
             "video_views": 0,
             "total_interactions": 3,
-            "timestamp": "2026-11-07T15:01:07+0000"
+            "timestamp": "2026-09-19T16:48:40+0000"
           },
           {
-            "caption": "📍 Alvarado, Tolima",
+            "caption": "📍 Alvarado, Tolima — Tamarindo Real",
+            "type": "Video",
+            "likes": 2,
+            "comments": 0,
+            "video_views": 0,
+            "total_interactions": 2,
+            "timestamp": "2026-11-14T21:36:55+0000"
+          },
+          {
+            "caption": "📍 Alvarado, Tolima — Tamarindo Real",
             "type": "Imagen",
             "likes": 2,
             "comments": 0,
             "video_views": 0,
             "total_interactions": 2,
-            "timestamp": "2026-12-05T15:00:12+0000"
+            "timestamp": "2026-11-10T15:14:30+0000"
           }
         ],
         "monthly": {
@@ -237,11 +237,11 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 8414,
+            "views": 8429,
             "interactions": 32,
             "accounts_engaged": 21,
             "profile_views": 44,
-            "followers": 1435
+            "followers": 1436
           }
         }
       },
