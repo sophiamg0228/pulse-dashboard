@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:04:33.645Z",
+  "updated": "2026-12-20T19:02:54.902Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
@@ -8,7 +8,7 @@
         "followers": 6310,
         "media_count": 562,
         "views_30d": 33787,
-        "reach_28d": 7255,
+        "reach_28d": 7264,
         "interactions_30d": 208,
         "accounts_engaged_30d": 90,
         "profile_views_30d": 776,
@@ -52,10 +52,10 @@
           {
             "caption": "🏓 ¡Ping pong de preguntas en Odontoclave Mayorca!",
             "type": "Video",
-            "likes": 10,
+            "likes": 11,
             "comments": 1,
             "video_views": 0,
-            "total_interactions": 11,
+            "total_interactions": 12,
             "timestamp": "2026-12-09T22:46:27+0000"
           },
           {
@@ -98,10 +98,10 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 21933,
-            "interactions": 118,
-            "accounts_engaged": 54,
-            "profile_views": 473,
+            "views": 22098,
+            "interactions": 120,
+            "accounts_engaged": 55,
+            "profile_views": 477,
             "followers": 6310
           }
         }
@@ -147,7 +147,7 @@
         "followers": 1436,
         "media_count": 683,
         "views_30d": 14736,
-        "reach_28d": 4399,
+        "reach_28d": 4434,
         "interactions_30d": 55,
         "accounts_engaged_30d": 35,
         "profile_views_30d": 67,
@@ -237,9 +237,9 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 8791,
-            "interactions": 36,
-            "accounts_engaged": 22,
+            "views": 8967,
+            "interactions": 37,
+            "accounts_engaged": 23,
             "profile_views": 48,
             "followers": 1436
           }
