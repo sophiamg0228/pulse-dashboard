@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T22:46:20.302Z",
+  "updated": "2026-12-20T01:40:27.290Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
@@ -7,11 +7,11 @@
         "username": "odontoclave",
         "followers": 6310,
         "media_count": 562,
-        "views_30d": 33965,
+        "views_30d": 33715,
         "reach_28d": 7231,
         "interactions_30d": 208,
-        "accounts_engaged_30d": 89,
-        "profile_views_30d": 782,
+        "accounts_engaged_30d": 90,
+        "profile_views_30d": 772,
         "top_posts": [
           {
             "caption": "💙 ¿Ya conoces al equipo que cuida tu sonrisa en la sede Puntoclave?",
@@ -98,10 +98,10 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 21767,
-            "interactions": 117,
+            "views": 21794,
+            "interactions": 118,
             "accounts_engaged": 54,
-            "profile_views": 464,
+            "profile_views": 465,
             "followers": 6310
           }
         }
@@ -144,13 +144,13 @@
       "name": "Ridasa Constructora",
       "ig": {
         "username": "ridasaconstructora",
-        "followers": 1436,
+        "followers": 1438,
         "media_count": 683,
-        "views_30d": 14824,
-        "reach_28d": 4451,
-        "interactions_30d": 51,
-        "accounts_engaged_30d": 34,
-        "profile_views_30d": 65,
+        "views_30d": 14679,
+        "reach_28d": 4460,
+        "interactions_30d": 55,
+        "accounts_engaged_30d": 35,
+        "profile_views_30d": 67,
         "top_posts": [
           {
             "caption": "📍 Alvarado, Tolima — Molino Country Club",
@@ -237,11 +237,11 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 8698,
+            "views": 8704,
             "interactions": 36,
             "accounts_engaged": 22,
             "profile_views": 48,
-            "followers": 1436
+            "followers": 1438
           }
         }
       },
