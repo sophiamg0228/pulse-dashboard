@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T03:05:15.894Z",
+  "updated": "2026-12-23T11:10:26.694Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
@@ -7,11 +7,11 @@
         "username": "odontoclave",
         "followers": 6316,
         "media_count": 562,
-        "views_30d": 34166,
-        "reach_28d": 6546,
+        "views_30d": 34379,
+        "reach_28d": 6350,
         "interactions_30d": 212,
         "accounts_engaged_30d": 93,
-        "profile_views_30d": 788,
+        "profile_views_30d": 795,
         "top_posts": [
           {
             "caption": "💙 ¿Ya conoces al equipo que cuida tu sonrisa en la sede Puntoclave?",
@@ -98,10 +98,10 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 23875,
+            "views": 24092,
             "interactions": 132,
             "accounts_engaged": 59,
-            "profile_views": 543,
+            "profile_views": 550,
             "followers": 6316
           }
         }
@@ -146,11 +146,11 @@
         "username": "ridasaconstructora",
         "followers": 1436,
         "media_count": 684,
-        "views_30d": 15270,
+        "views_30d": 15350,
         "reach_28d": 4291,
         "interactions_30d": 59,
         "accounts_engaged_30d": 38,
-        "profile_views_30d": 76,
+        "profile_views_30d": 77,
         "top_posts": [
           {
             "caption": "🚨 ¡ATENCIÓN! Esta promo no se repite: 600 m² por $45 MILLONES 🚨",
@@ -237,10 +237,10 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 10433,
+            "views": 10540,
             "interactions": 46,
             "accounts_engaged": 29,
-            "profile_views": 61,
+            "profile_views": 62,
             "followers": 1436
           }
         }
