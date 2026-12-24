@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:56:52.802Z",
+  "updated": "2026-12-24T12:11:28.283Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
@@ -7,11 +7,11 @@
         "username": "odontoclave",
         "followers": 6318,
         "media_count": 562,
-        "views_30d": 33906,
-        "reach_28d": 6384,
+        "views_30d": 34005,
+        "reach_28d": 6133,
         "interactions_30d": 209,
         "accounts_engaged_30d": 91,
-        "profile_views_30d": 791,
+        "profile_views_30d": 792,
         "top_posts": [
           {
             "caption": "💙 ¿Ya conoces al equipo que cuida tu sonrisa en la sede Puntoclave?",
@@ -98,10 +98,10 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 24786,
+            "views": 24890,
             "interactions": 134,
             "accounts_engaged": 60,
-            "profile_views": 567,
+            "profile_views": 569,
             "followers": 6318
           }
         }
@@ -146,8 +146,8 @@
         "username": "ridasaconstructora",
         "followers": 1435,
         "media_count": 684,
-        "views_30d": 14952,
-        "reach_28d": 4496,
+        "views_30d": 14961,
+        "reach_28d": 4443,
         "interactions_30d": 61,
         "accounts_engaged_30d": 39,
         "profile_views_30d": 83,
@@ -237,7 +237,7 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 11293,
+            "views": 11326,
             "interactions": 51,
             "accounts_engaged": 32,
             "profile_views": 71,
