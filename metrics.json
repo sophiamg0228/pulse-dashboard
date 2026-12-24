@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:39:11.029Z",
+  "updated": "2026-12-24T04:56:52.802Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
@@ -7,11 +7,11 @@
         "username": "odontoclave",
         "followers": 6318,
         "media_count": 562,
-        "views_30d": 34379,
-        "reach_28d": 6383,
-        "interactions_30d": 212,
-        "accounts_engaged_30d": 93,
-        "profile_views_30d": 795,
+        "views_30d": 33906,
+        "reach_28d": 6384,
+        "interactions_30d": 209,
+        "accounts_engaged_30d": 91,
+        "profile_views_30d": 791,
         "top_posts": [
           {
             "caption": "💙 ¿Ya conoces al equipo que cuida tu sonrisa en la sede Puntoclave?",
@@ -98,10 +98,10 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 24576,
-            "interactions": 133,
-            "accounts_engaged": 59,
-            "profile_views": 563,
+            "views": 24786,
+            "interactions": 134,
+            "accounts_engaged": 60,
+            "profile_views": 567,
             "followers": 6318
           }
         }
@@ -144,13 +144,13 @@
       "name": "Ridasa Constructora",
       "ig": {
         "username": "ridasaconstructora",
-        "followers": 1436,
+        "followers": 1435,
         "media_count": 684,
-        "views_30d": 15350,
-        "reach_28d": 4478,
-        "interactions_30d": 59,
-        "accounts_engaged_30d": 38,
-        "profile_views_30d": 77,
+        "views_30d": 14952,
+        "reach_28d": 4496,
+        "interactions_30d": 61,
+        "accounts_engaged_30d": 39,
+        "profile_views_30d": 83,
         "top_posts": [
           {
             "caption": "🚨 ¡ATENCIÓN! Esta promo no se repite: 600 m² por $45 MILLONES 🚨",
@@ -237,11 +237,11 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 11198,
+            "views": 11293,
             "interactions": 51,
             "accounts_engaged": 32,
-            "profile_views": 69,
-            "followers": 1436
+            "profile_views": 71,
+            "followers": 1435
           }
         }
       },
