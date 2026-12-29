@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-28T18:33:56.430Z",
+  "updated": "2026-12-29T02:09:41.480Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
         "followers": 6317,
-        "media_count": 562,
-        "views_30d": 28728,
-        "reach_28d": 5567,
-        "interactions_30d": 149,
+        "media_count": 563,
+        "views_30d": 29105,
+        "reach_28d": 5592,
+        "interactions_30d": 159,
         "accounts_engaged_30d": 63,
-        "profile_views_30d": 700,
+        "profile_views_30d": 701,
         "top_posts": [
           {
             "caption": "💙 ¿Ya conoces al equipo que cuida tu sonrisa en la sede Puntoclave?",
@@ -98,10 +98,10 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 26789,
-            "interactions": 143,
+            "views": 27308,
+            "interactions": 152,
             "accounts_engaged": 60,
-            "profile_views": 646,
+            "profile_views": 659,
             "followers": 6317
           }
         }
@@ -146,11 +146,11 @@
         "username": "ridasaconstructora",
         "followers": 1436,
         "media_count": 684,
-        "views_30d": 16515,
-        "reach_28d": 5220,
-        "interactions_30d": 63,
-        "accounts_engaged_30d": 41,
-        "profile_views_30d": 102,
+        "views_30d": 17142,
+        "reach_28d": 5315,
+        "interactions_30d": 68,
+        "accounts_engaged_30d": 45,
+        "profile_views_30d": 108,
         "top_posts": [
           {
             "caption": "🚨 ¡ATENCIÓN! Esta promo no se repite: 600 m² por $45 MILLONES 🚨",
@@ -237,10 +237,10 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 15248,
-            "interactions": 63,
-            "accounts_engaged": 42,
-            "profile_views": 101,
+            "views": 15615,
+            "interactions": 67,
+            "accounts_engaged": 44,
+            "profile_views": 104,
             "followers": 1436
           }
         }
