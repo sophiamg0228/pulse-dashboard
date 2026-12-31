@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-30T21:48:14.969Z",
+  "updated": "2026-12-31T02:09:26.062Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
-        "followers": 6315,
+        "followers": 6313,
         "media_count": 563,
-        "views_30d": 29589,
-        "reach_28d": 5309,
-        "interactions_30d": 160,
-        "accounts_engaged_30d": 64,
-        "profile_views_30d": 728,
+        "views_30d": 28828,
+        "reach_28d": 5312,
+        "interactions_30d": 159,
+        "accounts_engaged_30d": 62,
+        "profile_views_30d": 717,
         "top_posts": [
           {
             "caption": "💙 ¿Ya conoces al equipo que cuida tu sonrisa en la sede Puntoclave?",
@@ -98,16 +98,16 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 28665,
-            "interactions": 158,
-            "accounts_engaged": 62,
-            "profile_views": 715,
-            "followers": 6315
+            "views": 0,
+            "interactions": 0,
+            "accounts_engaged": 0,
+            "profile_views": 0,
+            "followers": 6313
           }
         }
       },
       "fb": {
-        "fans": 7151,
+        "fans": 7150,
         "impressions_30d": 0,
         "reach_30d": 0,
         "engagements_30d": 0,
@@ -146,11 +146,11 @@
         "username": "ridasaconstructora",
         "followers": 1438,
         "media_count": 685,
-        "views_30d": 17515,
+        "views_30d": 16884,
         "reach_28d": 5061,
-        "interactions_30d": 72,
-        "accounts_engaged_30d": 48,
-        "profile_views_30d": 117,
+        "interactions_30d": 73,
+        "accounts_engaged_30d": 49,
+        "profile_views_30d": 118,
         "top_posts": [
           {
             "caption": "🚨 ¡ATENCIÓN! Esta promo no se repite: 600 m² por $45 MILLONES 🚨",
@@ -237,10 +237,10 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 16803,
-            "interactions": 72,
-            "accounts_engaged": 48,
-            "profile_views": 116,
+            "views": 0,
+            "interactions": 0,
+            "accounts_engaged": 0,
+            "profile_views": 0,
             "followers": 1438
           }
         }
