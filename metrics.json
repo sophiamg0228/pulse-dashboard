@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-31T23:59:12.170Z",
+  "updated": "2027-01-01T06:30:18.405Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
-        "followers": 6314,
+        "followers": 6313,
         "media_count": 563,
-        "views_30d": 28927,
+        "views_30d": 27673,
         "reach_28d": 5285,
-        "interactions_30d": 159,
-        "accounts_engaged_30d": 62,
-        "profile_views_30d": 717,
+        "interactions_30d": 143,
+        "accounts_engaged_30d": 57,
+        "profile_views_30d": 685,
         "top_posts": [
           {
             "caption": "💙 ¿Ya conoces al equipo que cuida tu sonrisa en la sede Puntoclave?",
@@ -98,11 +98,18 @@
             "followers": 6310
           },
           "2026-12": {
+            "views": 27673,
+            "interactions": 143,
+            "accounts_engaged": 57,
+            "profile_views": 685,
+            "followers": 6313
+          },
+          "2027-01": {
             "views": 0,
             "interactions": 0,
             "accounts_engaged": 0,
             "profile_views": 0,
-            "followers": 6314
+            "followers": 6313
           }
         }
       },
@@ -136,6 +143,11 @@
             "impressions": 0,
             "engagements": 0,
             "reach": 0
+          },
+          "2027-01": {
+            "impressions": 0,
+            "engagements": 0,
+            "reach": 0
           }
         }
       }
@@ -146,11 +158,11 @@
         "username": "ridasaconstructora",
         "followers": 1437,
         "media_count": 685,
-        "views_30d": 16903,
-        "reach_28d": 5286,
-        "interactions_30d": 73,
-        "accounts_engaged_30d": 49,
-        "profile_views_30d": 119,
+        "views_30d": 16789,
+        "reach_28d": 5316,
+        "interactions_30d": 75,
+        "accounts_engaged_30d": 52,
+        "profile_views_30d": 122,
         "top_posts": [
           {
             "caption": "🚨 ¡ATENCIÓN! Esta promo no se repite: 600 m² por $45 MILLONES 🚨",
@@ -237,6 +249,13 @@
             "followers": 1430
           },
           "2026-12": {
+            "views": 16789,
+            "interactions": 75,
+            "accounts_engaged": 52,
+            "profile_views": 122,
+            "followers": 1437
+          },
+          "2027-01": {
             "views": 0,
             "interactions": 0,
             "accounts_engaged": 0,
@@ -272,6 +291,11 @@
             "reach": 0
           },
           "2026-12": {
+            "impressions": 0,
+            "engagements": 0,
+            "reach": 0
+          },
+          "2027-01": {
             "impressions": 0,
             "engagements": 0,
             "reach": 0
