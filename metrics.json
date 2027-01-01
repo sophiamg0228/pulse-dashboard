@@ -1,14 +1,14 @@
 {
-  "updated": "2027-01-01T06:30:18.405Z",
+  "updated": "2027-01-01T15:35:47.370Z",
   "clients": {
     "odontoclave": {
       "name": "Odontoclave",
       "ig": {
         "username": "odontoclave",
-        "followers": 6313,
+        "followers": 6312,
         "media_count": 563,
-        "views_30d": 27673,
-        "reach_28d": 5285,
+        "views_30d": 27689,
+        "reach_28d": 4196,
         "interactions_30d": 143,
         "accounts_engaged_30d": 57,
         "profile_views_30d": 685,
@@ -98,18 +98,18 @@
             "followers": 6310
           },
           "2026-12": {
-            "views": 27673,
+            "views": 27689,
             "interactions": 143,
             "accounts_engaged": 57,
             "profile_views": 685,
-            "followers": 6313
+            "followers": 6312
           },
           "2027-01": {
-            "views": 0,
+            "views": 11,
             "interactions": 0,
             "accounts_engaged": 0,
             "profile_views": 0,
-            "followers": 6313
+            "followers": 6312
           }
         }
       },
@@ -156,10 +156,10 @@
       "name": "Ridasa Constructora",
       "ig": {
         "username": "ridasaconstructora",
-        "followers": 1437,
+        "followers": 1439,
         "media_count": 685,
-        "views_30d": 16789,
-        "reach_28d": 5316,
+        "views_30d": 16805,
+        "reach_28d": 5361,
         "interactions_30d": 75,
         "accounts_engaged_30d": 52,
         "profile_views_30d": 122,
@@ -249,18 +249,18 @@
             "followers": 1430
           },
           "2026-12": {
-            "views": 16789,
+            "views": 16805,
             "interactions": 75,
             "accounts_engaged": 52,
             "profile_views": 122,
-            "followers": 1437
+            "followers": 1439
           },
           "2027-01": {
-            "views": 0,
-            "interactions": 0,
-            "accounts_engaged": 0,
+            "views": 287,
+            "interactions": 1,
+            "accounts_engaged": 1,
             "profile_views": 0,
-            "followers": 1437
+            "followers": 1439
           }
         }
       },
